@@ -25,7 +25,7 @@ importers:
         version: 25.9.5
       astro:
         specifier: ^7.3.2
-        version: 7.3.2(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.3)(@types/node@25.9.5)(terser@5.48.0)
+        version: 7.3.2(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.3)(@types/node@25.9.5)(terser@5.51.4)
       astro-robots-txt:
         specifier: ^1.0.0
         version: 1.0.0
@@ -34,10 +34,10 @@ importers:
         version: 4.3.2
       vite-plugin-compression:
         specifier: ^0.5.1
-        version: 0.5.1(supports-color@7.2.0)(vite@8.1.4(@types/node@25.9.5)(esbuild@0.28.1)(terser@5.48.0))
+        version: 0.5.1(supports-color@7.2.0)(vite@8.1.4(@types/node@25.9.5)(esbuild@0.28.1)(terser@5.51.4))
       vite-plugin-pwa:
         specifier: ^1.3.0
-        version: 1.3.0(supports-color@7.2.0)(vite@8.1.4(@types/node@25.9.5)(esbuild@0.28.1)(terser@5.48.0))(workbox-build@7.4.1(supports-color@7.2.0))(workbox-window@7.4.1)
+        version: 1.3.0(supports-color@7.2.0)(vite@8.1.4(@types/node@25.9.5)(esbuild@0.28.1)(terser@5.51.4))(workbox-build@7.4.1(supports-color@7.2.0))(workbox-window@7.4.1)
 
 packages:
 
@@ -2698,8 +2698,8 @@ packages:
     resolution: {integrity: sha512-G13vtMYPT/J8A4X2SjdtBTphZlrp1gKv6hZiOjw14RCWg6GbHuQBGtjlx75xLbYV/wEc0D7G5K4rxKP/cXk8Bw==}
     engines: {node: '>=10'}
 
-  terser@5.48.0:
-    resolution: {integrity: sha512-J/9An6vs9Us6wKRriSFXBWdRZapREHqFzdNUKk0pmu804EMR6dr6winwo7e5JDxN4xahxQsuysyYFwlwj4XN/Q==}
+  terser@5.51.4:
+    resolution: {integrity: sha512-VPi1CkDvCWLGUVIToctNBG+NdHbSXwOPjHJnQ3pdB0XknaldnI76wSkAFOGxV2ZdkzOP5d6gpQ5c58XvDghRvw==}
     engines: {node: '>=10'}
     hasBin: true
 
@@ -4224,7 +4224,7 @@ snapshots:
     dependencies:
       serialize-javascript: 7.0.5
       smob: 1.6.2
-      terser: 5.48.0
+      terser: 5.51.4
     optionalDependencies:
       rollup: 4.61.1
 
@@ -4453,7 +4453,7 @@ snapshots:
       valid-filename: 4.0.0
       zod: 3.25.76
 
-  astro@7.3.2(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.3)(@types/node@25.9.5)(terser@5.48.0):
+  astro@7.3.2(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.3)(@types/node@25.9.5)(terser@5.51.4):
     dependencies:
       '@astrojs/compiler-rs': 0.4.0(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.3)
       '@astrojs/internal-helpers': 0.11.0
@@ -4503,8 +4503,8 @@ snapshots:
       ultrahtml: 1.7.0
       unifont: 0.7.5
       unstorage: 1.17.5
-      vite: 8.1.4(@types/node@25.9.5)(esbuild@0.28.1)(terser@5.48.0)
-      vitefu: 1.1.3(vite@8.1.4(@types/node@25.9.5)(esbuild@0.28.1)(terser@5.48.0))
+      vite: 8.1.4(@types/node@25.9.5)(esbuild@0.28.1)(terser@5.51.4)
+      vitefu: 1.1.3(vite@8.1.4(@types/node@25.9.5)(esbuild@0.28.1)(terser@5.51.4))
       xxhash-wasm: 1.1.0
       yargs-parser: 22.0.0
       zod: 4.6.2
@@ -5918,7 +5918,7 @@ snapshots:
       type-fest: 0.16.0
       unique-string: 2.0.0
 
-  terser@5.48.0:
+  terser@5.51.4:
     dependencies:
       '@jridgewell/source-map': 0.3.11
       acorn: 8.17.0
@@ -6090,27 +6090,27 @@ snapshots:
       '@types/unist': 3.0.3
       vfile-message: 4.0.3
 
-  vite-plugin-compression@0.5.1(supports-color@7.2.0)(vite@8.1.4(@types/node@25.9.5)(esbuild@0.28.1)(terser@5.48.0)):
+  vite-plugin-compression@0.5.1(supports-color@7.2.0)(vite@8.1.4(@types/node@25.9.5)(esbuild@0.28.1)(terser@5.51.4)):
     dependencies:
       chalk: 4.1.2
       debug: 4.4.3(supports-color@7.2.0)
       fs-extra: 10.1.0
-      vite: 8.1.4(@types/node@25.9.5)(esbuild@0.28.1)(terser@5.48.0)
+      vite: 8.1.4(@types/node@25.9.5)(esbuild@0.28.1)(terser@5.51.4)
     transitivePeerDependencies:
       - supports-color
 
-  vite-plugin-pwa@1.3.0(supports-color@7.2.0)(vite@8.1.4(@types/node@25.9.5)(esbuild@0.28.1)(terser@5.48.0))(workbox-build@7.4.1(supports-color@7.2.0))(workbox-window@7.4.1):
+  vite-plugin-pwa@1.3.0(supports-color@7.2.0)(vite@8.1.4(@types/node@25.9.5)(esbuild@0.28.1)(terser@5.51.4))(workbox-build@7.4.1(supports-color@7.2.0))(workbox-window@7.4.1):
     dependencies:
       debug: 4.4.3(supports-color@7.2.0)
       pretty-bytes: 6.1.1
       tinyglobby: 0.2.17
-      vite: 8.1.4(@types/node@25.9.5)(esbuild@0.28.1)(terser@5.48.0)
+      vite: 8.1.4(@types/node@25.9.5)(esbuild@0.28.1)(terser@5.51.4)
       workbox-build: 7.4.1(supports-color@7.2.0)
       workbox-window: 7.4.1
     transitivePeerDependencies:
       - supports-color
 
-  vite@8.1.4(@types/node@25.9.5)(esbuild@0.28.1)(terser@5.48.0):
+  vite@8.1.4(@types/node@25.9.5)(esbuild@0.28.1)(terser@5.51.4):
     dependencies:
       lightningcss: 1.32.0
       picomatch: 4.0.5
@@ -6121,11 +6121,11 @@ snapshots:
       '@types/node': 25.9.5
       esbuild: 0.28.1
       fsevents: 2.3.3
-      terser: 5.48.0
+      terser: 5.51.4
 
-  vitefu@1.1.3(vite@8.1.4(@types/node@25.9.5)(esbuild@0.28.1)(terser@5.48.0)):
+  vitefu@1.1.3(vite@8.1.4(@types/node@25.9.5)(esbuild@0.28.1)(terser@5.51.4)):
     optionalDependencies:
-      vite: 8.1.4(@types/node@25.9.5)(esbuild@0.28.1)(terser@5.48.0)
+      vite: 8.1.4(@types/node@25.9.5)(esbuild@0.28.1)(terser@5.51.4)
 
   webidl-conversions@4.0.2: {}
 
